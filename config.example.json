@@ -1,0 +1,42 @@
+{
+  "//_readme": "复制为本目录 config.json 后按需修改。以 // 或 # 开头的键是注释，加载时忽略。",
+  "//_note": "域名临时邮箱本身没有密码。下面 cloudmail_* 仅在用 CloudMail 管理端时需要【管理员】账号，不是临时邮箱密码。",
+
+  "// email_provider": "cloudflare | cloudmail | duckmail | yyds | hotmail。域名 catch-all 常用 cloudflare。",
+  "email_provider": "cloudflare",
+
+  "// defaultDomains": "临时邮箱域名，逗号分隔；创建地址时轮换使用。",
+  "defaultDomains": "reg.example.com",
+
+  "proxy": "",
+
+  "// ===== Cloudflare 临时邮箱 Worker（推荐，无需任何邮箱密码）=====": "",
+  "cloudflare_api_base": "https://your-mail-worker.example.workers.dev",
+  "cloudflare_api_key": "",
+  "cloudflare_auth_mode": "none",
+  "cloudflare_path_domains": "/api/domains",
+  "cloudflare_path_accounts": "/api/new_address",
+  "cloudflare_path_token": "/api/token",
+  "cloudflare_path_messages": "/api/mails",
+
+  "// ===== CloudMail 管理端（仅 email_provider=cloudmail 时需要）=====": "",
+  "// cloudmail_*": "这里填的是管理后台登录账号，用来调公开收件 API；临时地址仍是随机生成、无密码。",
+  "cloudmail_url": "",
+  "cloudmail_admin_email": "",
+  "cloudmail_password": "",
+
+  "duckmail_api_key": "",
+  "yyds_api_key": "",
+  "yyds_jwt": "",
+
+  "// ===== Hotmail（仅 hotmail/outlookmail；与域名临时邮箱无关）=====": "",
+  "hotmail_accounts_file": "mail_credentials.txt",
+  "hotmail_alias_mode": "random",
+  "hotmail_alias_random_length": 8,
+  "hotmail_max_aliases_per_account": 5,
+  "hotmail_poll_interval": 5,
+  "hotmail_recent_seconds": 900,
+
+  "mail_timeout": 150,
+  "mail_poll_interval": 0.3
+}

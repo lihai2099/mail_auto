@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.env
+config.json
+mail_credentials.txt
+emails_used.txt
+emails_error.txt
+login_credentials.txt
